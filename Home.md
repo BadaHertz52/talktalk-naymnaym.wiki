@@ -5,6 +5,7 @@
 ## 문서
 - 버전별 업데이트 히스토리
   - v0.1.0 (작업 중)
+- [개발 의사결정 아카이브](개발-의사결정-아카이브)
 
 ## 개발
 - 스택: Vite + React + TS / Zustand / react-router / Canvas
